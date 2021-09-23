@@ -1,1 +1,0 @@
-This is the home page for group 6 in CS 4306-010 for the fall 2021 semester.
